@@ -1,0 +1,741 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08A7E2FFCB6641A8758D88E7 /* DebugLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9976846AF2D4807DD2DC934 /* DebugLaunch.swift */; };
+		096F5BE9E856DA6CB783E531 /* MoneyUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4AB452D9B0505F8AD335757 /* MoneyUseCases.swift */; };
+		162147BB813A234DBF20B4F5 /* PaytmHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D190385F6593B7DA8BBD5AB /* PaytmHomeView.swift */; };
+		1E9C874399FF6D8FA5904C6B /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92DBF1B6253A5888705780B1 /* UserProfile.swift */; };
+		4623B51C41FD6FDB179BE471 /* Repositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2694C101FF2D53748D02068 /* Repositories.swift */; };
+		4688D47ABFD4AFAB138705C4 /* KamaiSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC9D43DA76DA7954A167F917 /* KamaiSetupView.swift */; };
+		59F1B415CD692F9469996840 /* GrowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF586705B68593A415437A2F /* GrowView.swift */; };
+		5BAC613AE025B3448B389ABF /* Analysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = B06526D5B4B36B7846747E3E /* Analysis.swift */; };
+		5D039BA4E055750CE245AB08 /* KamaiHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC80B17A5F0420B779A4AA3A /* KamaiHubView.swift */; };
+		7839944F6C2EB43A2F108CD6 /* KamaiWalletApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D777EC95CC2F139B403ADCA /* KamaiWalletApp.swift */; };
+		79C8CE084FB69372217B6DFC /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17950E7AC727970EAA149C79 /* InsightsView.swift */; };
+		7F3DCE771D81C23DA53D4A9D /* MoneyRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 362CEF24182B712AB2345D83 /* MoneyRulesTests.swift */; };
+		82E61AB605A54AB305F0E2A2 /* DateMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = C890F92DBF970ABB4AA49757 /* DateMath.swift */; };
+		8511BA501C431743E0D24F86 /* Plans.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB2B7B8DC776FFDE894A6F3 /* Plans.swift */; };
+		8600F8FCF303835FC0A30CF8 /* Rupee.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05B83E9DA84F19EE0727CD97 /* Rupee.swift */; };
+		870CCFC1A490D0C8620FC7A4 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE5A2939F176379F7B494AB0 /* AppDependencies.swift */; };
+		8B3156F69928D90801539691 /* KamaiHubViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD50B15680BDA601DB04416C /* KamaiHubViewModel.swift */; };
+		9079C0FD9E1F1F54745D9698 /* PayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E062AB33A34A509BEBD744B3 /* PayView.swift */; };
+		959DA1C56C98367732C7451A /* Bucket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 330426156CF93588F8CB3270 /* Bucket.swift */; };
+		9BA7077945CE328C22DFE379 /* RuleBasedInsightService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11B4A9F736B6D8366C391253 /* RuleBasedInsightService.swift */; };
+		9EFC5B88C5AA5BD3DB4F2CC2 /* SwiftDataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 882312674BA00AEB8C313DF9 /* SwiftDataModels.swift */; };
+		AB9896DE963DDC71A29F640A /* PaytmTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E4C46D86500B752EE0821ED /* PaytmTheme.swift */; };
+		B1EA94F55C812015DE80885D /* PTComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9066DD41B99E16DBCA33D3 /* PTComponents.swift */; };
+		B8C539DDB0CE14AF8CFAF739 /* SwiftDataWalletRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2C44C94DE1798CCCAC56B1 /* SwiftDataWalletRepository.swift */; };
+		B94CD8A521FF60C0C432EFFE /* BucketsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFD2CB06677FA151E8A60CA1 /* BucketsView.swift */; };
+		BBFB9BD1A8B996521F06B57F /* AdvanceOfferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54CB268ECCCD15D87C7D07BE /* AdvanceOfferView.swift */; };
+		C51D51BB727CFD6FAE45F8DD /* CloseDayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5934A7DD9D94258C987FBC0B /* CloseDayView.swift */; };
+		C6A39F1F6AEB1EBAF4B96D2C /* MoneyRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 733E636B22609682303429C8 /* MoneyRules.swift */; };
+		C8BA7BE3EAA644C07CFD06E0 /* WalletTransaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F285FA2F5E12AC3A1E96AB /* WalletTransaction.swift */; };
+		C9E130A80DD336DC7EE4C8CA /* SetupUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFAD3B04FBE9F53515FC182E /* SetupUseCases.swift */; };
+		D6E559B0ACF2D35815F959B5 /* BFSIUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF97DE38F0E46FC54EE66624 /* BFSIUseCases.swift */; };
+		D84ACA83BCDE78758AD46537 /* DemoPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DA395FB85ABFB9B75D60560 /* DemoPanelView.swift */; };
+		DA00471F824B5F8CB8F8191C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1D7C42D6A7BAAD5C48870F0E /* Assets.xcassets */; };
+		F1931B19D2BC3D6FAC945115 /* MockHistoryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5958385182D0D5C0021C102 /* MockHistoryRepository.swift */; };
+		F28E77FF20B31B4BCF1DBB38 /* KamaiSetupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ECCD79586A1EC4ECF5ED785 /* KamaiSetupViewModel.swift */; };
+		FEFDB5E649A7B94C4D68074A /* WalletStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5638149E07849C14DAB6A460 /* WalletStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0B5E6FB1097C94FEC87035C7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0FC32CA07B8148A2C50354BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 30CFB2E892505565D5663722;
+			remoteInfo = KamaiWallet;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05B83E9DA84F19EE0727CD97 /* Rupee.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rupee.swift; sourceTree = "<group>"; };
+		0DA395FB85ABFB9B75D60560 /* DemoPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoPanelView.swift; sourceTree = "<group>"; };
+		11B4A9F736B6D8366C391253 /* RuleBasedInsightService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleBasedInsightService.swift; sourceTree = "<group>"; };
+		17950E7AC727970EAA149C79 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		1D7C42D6A7BAAD5C48870F0E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		330426156CF93588F8CB3270 /* Bucket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bucket.swift; sourceTree = "<group>"; };
+		362CEF24182B712AB2345D83 /* MoneyRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyRulesTests.swift; sourceTree = "<group>"; };
+		3D9066DD41B99E16DBCA33D3 /* PTComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PTComponents.swift; sourceTree = "<group>"; };
+		40AB25FF7C2467D6CE7FF77C /* KamaiWalletTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KamaiWalletTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4ECCD79586A1EC4ECF5ED785 /* KamaiSetupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KamaiSetupViewModel.swift; sourceTree = "<group>"; };
+		54CB268ECCCD15D87C7D07BE /* AdvanceOfferView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvanceOfferView.swift; sourceTree = "<group>"; };
+		5638149E07849C14DAB6A460 /* WalletStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletStore.swift; sourceTree = "<group>"; };
+		5934A7DD9D94258C987FBC0B /* CloseDayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloseDayView.swift; sourceTree = "<group>"; };
+		733E636B22609682303429C8 /* MoneyRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyRules.swift; sourceTree = "<group>"; };
+		77F285FA2F5E12AC3A1E96AB /* WalletTransaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletTransaction.swift; sourceTree = "<group>"; };
+		7A2C44C94DE1798CCCAC56B1 /* SwiftDataWalletRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataWalletRepository.swift; sourceTree = "<group>"; };
+		7D777EC95CC2F139B403ADCA /* KamaiWalletApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KamaiWalletApp.swift; sourceTree = "<group>"; };
+		882312674BA00AEB8C313DF9 /* SwiftDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataModels.swift; sourceTree = "<group>"; };
+		8E4C46D86500B752EE0821ED /* PaytmTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaytmTheme.swift; sourceTree = "<group>"; };
+		92DBF1B6253A5888705780B1 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		9BB2B7B8DC776FFDE894A6F3 /* Plans.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plans.swift; sourceTree = "<group>"; };
+		9D190385F6593B7DA8BBD5AB /* PaytmHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaytmHomeView.swift; sourceTree = "<group>"; };
+		AE5A2939F176379F7B494AB0 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		B06526D5B4B36B7846747E3E /* Analysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Analysis.swift; sourceTree = "<group>"; };
+		B2694C101FF2D53748D02068 /* Repositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repositories.swift; sourceTree = "<group>"; };
+		B9976846AF2D4807DD2DC934 /* DebugLaunch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugLaunch.swift; sourceTree = "<group>"; };
+		BD50B15680BDA601DB04416C /* KamaiHubViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KamaiHubViewModel.swift; sourceTree = "<group>"; };
+		BF586705B68593A415437A2F /* GrowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowView.swift; sourceTree = "<group>"; };
+		C890F92DBF970ABB4AA49757 /* DateMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateMath.swift; sourceTree = "<group>"; };
+		CF97DE38F0E46FC54EE66624 /* BFSIUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BFSIUseCases.swift; sourceTree = "<group>"; };
+		CFAD3B04FBE9F53515FC182E /* SetupUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupUseCases.swift; sourceTree = "<group>"; };
+		DC80B17A5F0420B779A4AA3A /* KamaiHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KamaiHubView.swift; sourceTree = "<group>"; };
+		E062AB33A34A509BEBD744B3 /* PayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayView.swift; sourceTree = "<group>"; };
+		E53AE23693D739D82DF052C7 /* KamaiWallet.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KamaiWallet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5958385182D0D5C0021C102 /* MockHistoryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockHistoryRepository.swift; sourceTree = "<group>"; };
+		EC9D43DA76DA7954A167F917 /* KamaiSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KamaiSetupView.swift; sourceTree = "<group>"; };
+		F4AB452D9B0505F8AD335757 /* MoneyUseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyUseCases.swift; sourceTree = "<group>"; };
+		FFD2CB06677FA151E8A60CA1 /* BucketsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BucketsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		02DAE6EA3A59E782EB8EE38D /* Pay */ = {
+			isa = PBXGroup;
+			children = (
+				E062AB33A34A509BEBD744B3 /* PayView.swift */,
+			);
+			path = Pay;
+			sourceTree = "<group>";
+		};
+		038ACFA295F903F5D9323B76 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				B2694C101FF2D53748D02068 /* Repositories.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		075B0912B8E7E24B043C4E55 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				B06526D5B4B36B7846747E3E /* Analysis.swift */,
+				330426156CF93588F8CB3270 /* Bucket.swift */,
+				9BB2B7B8DC776FFDE894A6F3 /* Plans.swift */,
+				92DBF1B6253A5888705780B1 /* UserProfile.swift */,
+				77F285FA2F5E12AC3A1E96AB /* WalletTransaction.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		1E7E9A46CB28C885B40201C1 /* KamaiWalletTests */ = {
+			isa = PBXGroup;
+			children = (
+				362CEF24182B712AB2345D83 /* MoneyRulesTests.swift */,
+			);
+			path = KamaiWalletTests;
+			sourceTree = "<group>";
+		};
+		258B66D58C4E1CD5C8D92935 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				5638149E07849C14DAB6A460 /* WalletStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		2FEE8C6B05B236662FAC3AA4 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C890F92DBF970ABB4AA49757 /* DateMath.swift */,
+				733E636B22609682303429C8 /* MoneyRules.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		33A5A77DD55D117C0E845B7B /* Host */ = {
+			isa = PBXGroup;
+			children = (
+				9D190385F6593B7DA8BBD5AB /* PaytmHomeView.swift */,
+			);
+			path = Host;
+			sourceTree = "<group>";
+		};
+		35A524837E8FAEBB58B8EF8B /* KamaiWallet */ = {
+			isa = PBXGroup;
+			children = (
+				A12EE5F645B998CD9C89F11B /* App */,
+				484D69F93D18875BC628A124 /* Core */,
+				603F585566E36AEDCC6EA5C6 /* Data */,
+				D64E978D5EF8FA2C4DC2E5C4 /* Domain */,
+				50B099CC96E92CC6B1BF9DA5 /* Presentation */,
+				8B7A2555B720E511CA47CD69 /* Resources */,
+			);
+			path = KamaiWallet;
+			sourceTree = "<group>";
+		};
+		484D69F93D18875BC628A124 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				7D5134DFFBCCC34D2C9875E7 /* DesignSystem */,
+				A4F418F45776EF3B36E0A511 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		50B099CC96E92CC6B1BF9DA5 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				33A5A77DD55D117C0E845B7B /* Host */,
+				5AEFF96EC3425DD6D1AE5736 /* Kamai */,
+				9FE59DE3A1905E01A82A8FE5 /* Setup */,
+				258B66D58C4E1CD5C8D92935 /* Shared */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		56930CEBADEFFF8139D2E909 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				7A2C44C94DE1798CCCAC56B1 /* SwiftDataWalletRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		5A56E7AA282044E967EE40FC /* Grow */ = {
+			isa = PBXGroup;
+			children = (
+				BF586705B68593A415437A2F /* GrowView.swift */,
+			);
+			path = Grow;
+			sourceTree = "<group>";
+		};
+		5AEFF96EC3425DD6D1AE5736 /* Kamai */ = {
+			isa = PBXGroup;
+			children = (
+				DC80B17A5F0420B779A4AA3A /* KamaiHubView.swift */,
+				BD50B15680BDA601DB04416C /* KamaiHubViewModel.swift */,
+				A13201E2FEC0829C8A93C091 /* Buckets */,
+				5A56E7AA282044E967EE40FC /* Grow */,
+				F8B158DBD470CBC37F8563D5 /* Insights */,
+				02DAE6EA3A59E782EB8EE38D /* Pay */,
+				F574E1A69EE5B005F98C302C /* Sheets */,
+			);
+			path = Kamai;
+			sourceTree = "<group>";
+		};
+		5D219D66976175AAD6B3CE65 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E5958385182D0D5C0021C102 /* MockHistoryRepository.swift */,
+				11B4A9F736B6D8366C391253 /* RuleBasedInsightService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		603F585566E36AEDCC6EA5C6 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				82F2B34759760114F86F3A87 /* Persistence */,
+				56930CEBADEFFF8139D2E909 /* Repositories */,
+				5D219D66976175AAD6B3CE65 /* Services */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		62E71F7C34A41B66D8B5F086 = {
+			isa = PBXGroup;
+			children = (
+				35A524837E8FAEBB58B8EF8B /* KamaiWallet */,
+				1E7E9A46CB28C885B40201C1 /* KamaiWalletTests */,
+				9A2DC68C5977A2D2CFB7070B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7D5134DFFBCCC34D2C9875E7 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				8E4C46D86500B752EE0821ED /* PaytmTheme.swift */,
+				3D9066DD41B99E16DBCA33D3 /* PTComponents.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		82F2B34759760114F86F3A87 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				882312674BA00AEB8C313DF9 /* SwiftDataModels.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		8A64F5064A002E7079F4EF08 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				CF97DE38F0E46FC54EE66624 /* BFSIUseCases.swift */,
+				F4AB452D9B0505F8AD335757 /* MoneyUseCases.swift */,
+				CFAD3B04FBE9F53515FC182E /* SetupUseCases.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		8B7A2555B720E511CA47CD69 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1D7C42D6A7BAAD5C48870F0E /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9A2DC68C5977A2D2CFB7070B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E53AE23693D739D82DF052C7 /* KamaiWallet.app */,
+				40AB25FF7C2467D6CE7FF77C /* KamaiWalletTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9FE59DE3A1905E01A82A8FE5 /* Setup */ = {
+			isa = PBXGroup;
+			children = (
+				EC9D43DA76DA7954A167F917 /* KamaiSetupView.swift */,
+				4ECCD79586A1EC4ECF5ED785 /* KamaiSetupViewModel.swift */,
+			);
+			path = Setup;
+			sourceTree = "<group>";
+		};
+		A12EE5F645B998CD9C89F11B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AE5A2939F176379F7B494AB0 /* AppDependencies.swift */,
+				B9976846AF2D4807DD2DC934 /* DebugLaunch.swift */,
+				7D777EC95CC2F139B403ADCA /* KamaiWalletApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A13201E2FEC0829C8A93C091 /* Buckets */ = {
+			isa = PBXGroup;
+			children = (
+				FFD2CB06677FA151E8A60CA1 /* BucketsView.swift */,
+			);
+			path = Buckets;
+			sourceTree = "<group>";
+		};
+		A4F418F45776EF3B36E0A511 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				05B83E9DA84F19EE0727CD97 /* Rupee.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		D64E978D5EF8FA2C4DC2E5C4 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				075B0912B8E7E24B043C4E55 /* Entities */,
+				038ACFA295F903F5D9323B76 /* Repositories */,
+				2FEE8C6B05B236662FAC3AA4 /* Services */,
+				8A64F5064A002E7079F4EF08 /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		F574E1A69EE5B005F98C302C /* Sheets */ = {
+			isa = PBXGroup;
+			children = (
+				54CB268ECCCD15D87C7D07BE /* AdvanceOfferView.swift */,
+				5934A7DD9D94258C987FBC0B /* CloseDayView.swift */,
+				0DA395FB85ABFB9B75D60560 /* DemoPanelView.swift */,
+			);
+			path = Sheets;
+			sourceTree = "<group>";
+		};
+		F8B158DBD470CBC37F8563D5 /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				17950E7AC727970EAA149C79 /* InsightsView.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		30CFB2E892505565D5663722 /* KamaiWallet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A5AF689B6B78EE23808C17AD /* Build configuration list for PBXNativeTarget "KamaiWallet" */;
+			buildPhases = (
+				63CF4616D6E71031CC122A83 /* Sources */,
+				23C5B5FAB515F10006B77E35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KamaiWallet;
+			packageProductDependencies = (
+			);
+			productName = KamaiWallet;
+			productReference = E53AE23693D739D82DF052C7 /* KamaiWallet.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BBBF09CCE752EBD49D645D14 /* KamaiWalletTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C9CACE1F16332EE141EC0E33 /* Build configuration list for PBXNativeTarget "KamaiWalletTests" */;
+			buildPhases = (
+				2206976501E04EEC751723C9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC9DB158595A308E2B7EC8DB /* PBXTargetDependency */,
+			);
+			name = KamaiWalletTests;
+			packageProductDependencies = (
+			);
+			productName = KamaiWalletTests;
+			productReference = 40AB25FF7C2467D6CE7FF77C /* KamaiWalletTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0FC32CA07B8148A2C50354BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					30CFB2E892505565D5663722 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 29ED7A642852412735EADD33 /* Build configuration list for PBXProject "KamaiWallet" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 62E71F7C34A41B66D8B5F086;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9A2DC68C5977A2D2CFB7070B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				30CFB2E892505565D5663722 /* KamaiWallet */,
+				BBBF09CCE752EBD49D645D14 /* KamaiWalletTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		23C5B5FAB515F10006B77E35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA00471F824B5F8CB8F8191C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2206976501E04EEC751723C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F3DCE771D81C23DA53D4A9D /* MoneyRulesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		63CF4616D6E71031CC122A83 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBFB9BD1A8B996521F06B57F /* AdvanceOfferView.swift in Sources */,
+				5BAC613AE025B3448B389ABF /* Analysis.swift in Sources */,
+				870CCFC1A490D0C8620FC7A4 /* AppDependencies.swift in Sources */,
+				D6E559B0ACF2D35815F959B5 /* BFSIUseCases.swift in Sources */,
+				959DA1C56C98367732C7451A /* Bucket.swift in Sources */,
+				B94CD8A521FF60C0C432EFFE /* BucketsView.swift in Sources */,
+				C51D51BB727CFD6FAE45F8DD /* CloseDayView.swift in Sources */,
+				82E61AB605A54AB305F0E2A2 /* DateMath.swift in Sources */,
+				08A7E2FFCB6641A8758D88E7 /* DebugLaunch.swift in Sources */,
+				D84ACA83BCDE78758AD46537 /* DemoPanelView.swift in Sources */,
+				59F1B415CD692F9469996840 /* GrowView.swift in Sources */,
+				79C8CE084FB69372217B6DFC /* InsightsView.swift in Sources */,
+				5D039BA4E055750CE245AB08 /* KamaiHubView.swift in Sources */,
+				8B3156F69928D90801539691 /* KamaiHubViewModel.swift in Sources */,
+				4688D47ABFD4AFAB138705C4 /* KamaiSetupView.swift in Sources */,
+				F28E77FF20B31B4BCF1DBB38 /* KamaiSetupViewModel.swift in Sources */,
+				7839944F6C2EB43A2F108CD6 /* KamaiWalletApp.swift in Sources */,
+				F1931B19D2BC3D6FAC945115 /* MockHistoryRepository.swift in Sources */,
+				C6A39F1F6AEB1EBAF4B96D2C /* MoneyRules.swift in Sources */,
+				096F5BE9E856DA6CB783E531 /* MoneyUseCases.swift in Sources */,
+				B1EA94F55C812015DE80885D /* PTComponents.swift in Sources */,
+				9079C0FD9E1F1F54745D9698 /* PayView.swift in Sources */,
+				162147BB813A234DBF20B4F5 /* PaytmHomeView.swift in Sources */,
+				AB9896DE963DDC71A29F640A /* PaytmTheme.swift in Sources */,
+				8511BA501C431743E0D24F86 /* Plans.swift in Sources */,
+				4623B51C41FD6FDB179BE471 /* Repositories.swift in Sources */,
+				9BA7077945CE328C22DFE379 /* RuleBasedInsightService.swift in Sources */,
+				8600F8FCF303835FC0A30CF8 /* Rupee.swift in Sources */,
+				C9E130A80DD336DC7EE4C8CA /* SetupUseCases.swift in Sources */,
+				9EFC5B88C5AA5BD3DB4F2CC2 /* SwiftDataModels.swift in Sources */,
+				B8C539DDB0CE14AF8CFAF739 /* SwiftDataWalletRepository.swift in Sources */,
+				1E9C874399FF6D8FA5904C6B /* UserProfile.swift in Sources */,
+				FEFDB5E649A7B94C4D68074A /* WalletStore.swift in Sources */,
+				C8BA7BE3EAA644C07CFD06E0 /* WalletTransaction.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CC9DB158595A308E2B7EC8DB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 30CFB2E892505565D5663722 /* KamaiWallet */;
+			targetProxy = 0B5E6FB1097C94FEC87035C7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		780102293B8FEF034E0A3B79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.catalystthree.KamaiWalletTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KamaiWallet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KamaiWallet";
+			};
+			name = Debug;
+		};
+		84400E8195E1F7D9B6854C0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.catalystthree.KamaiWalletTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KamaiWallet.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KamaiWallet";
+			};
+			name = Release;
+		};
+		A5E8DD8D14BCB8CF165DF17F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A9C2CB6EDD2AF926637AA97D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DEB6351FE2C9A70082B5B4A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Kamai Wallet";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.catalystthree.kamaiwallet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FDFD43B4FDF6C626B63DD017 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Kamai Wallet";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.catalystthree.kamaiwallet;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		29ED7A642852412735EADD33 /* Build configuration list for PBXProject "KamaiWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9C2CB6EDD2AF926637AA97D /* Debug */,
+				A5E8DD8D14BCB8CF165DF17F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A5AF689B6B78EE23808C17AD /* Build configuration list for PBXNativeTarget "KamaiWallet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FDFD43B4FDF6C626B63DD017 /* Debug */,
+				DEB6351FE2C9A70082B5B4A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C9CACE1F16332EE141EC0E33 /* Build configuration list for PBXNativeTarget "KamaiWalletTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				780102293B8FEF034E0A3B79 /* Debug */,
+				84400E8195E1F7D9B6854C0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0FC32CA07B8148A2C50354BB /* Project object */;
+}
